@@ -2,11 +2,9 @@
 
 Hi, I'm Vaibhav Sharma, a Backend Developer from India.
 
-💻 I build scalable backend applications using Java, Spring Boot, REST APIs, and PostgreSQL.
+💻 I build scalable AI & backend applications using Java, Spring Boot, REST APIs, Python, FastAPI and PostgreSQL.
 
-🔭 Currently working on backend systems, integrations, and distributed application development.
-
-🚀 My recent work includes building payment, logistics, inventory, and e-commerce backend systems.
+🚀 My recent work includes building payment, logistics, inventory, AI voice and e-commerce backend systems.
 
 🌱 Currently learning System Design, Microservices, Kafka, AWS, Docker, and Kubernetes.
 
